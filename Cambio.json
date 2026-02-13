@@ -1,0 +1,26 @@
+[{
+    "país": "Unión Monetaria Europea",
+    "moneda": "Euro",
+    "valor": 1.03545
+},
+{
+    "país": "Estados Unidos de América",
+    "moneda": "Dólar",
+    "valor": 1
+},
+{
+    "país": "DOLAR A PESO",
+    "moneda": "PESOE",
+    "valor": 20.8012
+},
+{
+    "país": "EURO A PESOS",
+    "moneda": "PESO",
+    "valor": 21.5375
+},
+{
+    "país": "EURO A DOLAR",
+    "moneda": "Dólar",
+    "valor": 1.03545
+}
+]

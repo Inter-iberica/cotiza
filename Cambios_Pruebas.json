@@ -1,0 +1,408 @@
+{
+  "equivalencias": [
+    {
+      "país": "País 1/",
+      "moneda": "Moneda",
+      "valor": null
+    },
+    {
+      "país": "",
+      "moneda": "",
+      "valor": null
+    },
+    {
+      "país": "abr-2025",
+      "moneda": "",
+      "valor": null
+    },
+    {
+      "país": "Arabia Saudita",
+      "moneda": "Riyal",
+      "valor": 0.2666
+    },
+    {
+      "país": "Argelia",
+      "moneda": "Dinar",
+      "valor": 0.0076
+    },
+    {
+      "país": "Argentina",
+      "moneda": "Peso",
+      "valor": 0.00086
+    },
+    {
+      "país": "Australia",
+      "moneda": "Dólar",
+      "valor": 0.6395
+    },
+    {
+      "país": "Bahamas",
+      "moneda": "Dólar",
+      "valor": 1
+    },
+    {
+      "país": "Barbados",
+      "moneda": "Dólar",
+      "valor": 0.5
+    },
+    {
+      "país": "Belice",
+      "moneda": "Dólar",
+      "valor": 0.5
+    },
+    {
+      "país": "Bermuda",
+      "moneda": "Dólar",
+      "valor": 1
+    },
+    {
+      "país": "Bolivia",
+      "moneda": "Boliviano",
+      "valor": 0.1452
+    },
+    {
+      "país": "Brasil",
+      "moneda": "Real",
+      "valor": 0.1765
+    },
+    {
+      "país": "Canadá",
+      "moneda": "Dólar",
+      "valor": 0.724
+    },
+    {
+      "país": "Chile",
+      "moneda": "Peso",
+      "valor": 0.00104
+    },
+    {
+      "país": "China",
+      "moneda": "Yuan continental",
+      "valor": 0.13752
+    },
+    {
+      "país": "China",
+      "moneda": "Yuan extracontinental 2/",
+      "valor": 0.1375
+    },
+    {
+      "país": "Colombia",
+      "moneda": "Peso 3/",
+      "valor": 0.23668
+    },
+    {
+      "país": "Corea del Sur",
+      "moneda": "Won 3/",
+      "valor": 0.7015
+    },
+    {
+      "país": "Costa Rica",
+      "moneda": "Colón",
+      "valor": 0.00198
+    },
+    {
+      "país": "Cuba",
+      "moneda": "Peso",
+      "valor": 0.0417
+    },
+    {
+      "país": "Dinamarca",
+      "moneda": "Corona",
+      "valor": 0.15222
+    },
+    {
+      "país": "Ecuador",
+      "moneda": "Dólar",
+      "valor": 1
+    },
+    {
+      "país": "Egipto",
+      "moneda": "Libra",
+      "valor": 0.0197
+    },
+    {
+      "país": "El Salvador",
+      "moneda": "Colón",
+      "valor": 0.1143
+    },
+    {
+      "país": "Emiratos Árabes Unidos",
+      "moneda": "Dirham",
+      "valor": 0.2723
+    },
+    {
+      "país": "Estados Unidos de América",
+      "moneda": "Dólar",
+      "valor": 1
+    },
+    {
+      "país": "Federación Rusa",
+      "moneda": "Rublo",
+      "valor": 0.01221
+    },
+    {
+      "país": "Fiyi",
+      "moneda": "Dólar",
+      "valor": 0.4404
+    },
+    {
+      "país": "Filipinas",
+      "moneda": "Peso",
+      "valor": 0.0179
+    },
+    {
+      "país": "Gran Bretaña",
+      "moneda": "Libra esterlina",
+      "valor": 1.33515
+    },
+    {
+      "país": "Guatemala",
+      "moneda": "Quetzal",
+      "valor": 0.1299
+    },
+    {
+      "país": "Guyana",
+      "moneda": "Dólar",
+      "valor": 0.00478
+    },
+    {
+      "país": "Honduras",
+      "moneda": "Lempira",
+      "valor": 0.0386
+    },
+    {
+      "país": "Hong Kong",
+      "moneda": "Dólar",
+      "valor": 0.12895
+    },
+    {
+      "país": "Hungría",
+      "moneda": "Florín",
+      "valor": 0.00281
+    },
+    {
+      "país": "India",
+      "moneda": "Rupia",
+      "valor": 0.01184
+    },
+    {
+      "país": "Indonesia",
+      "moneda": "Rupia 3/",
+      "valor": 0.06024
+    },
+    {
+      "país": "Irak",
+      "moneda": "Dinar",
+      "valor": 0.00076
+    },
+    {
+      "país": "Israel",
+      "moneda": "Shekel",
+      "valor": 0.27466
+    },
+    {
+      "país": "Jamaica",
+      "moneda": "Dólar",
+      "valor": 0.00634
+    },
+    {
+      "país": "Japón",
+      "moneda": "Yen",
+      "valor": 0.00701
+    },
+    {
+      "país": "Kenia",
+      "moneda": "Chelín",
+      "valor": 0.0077
+    },
+    {
+      "país": "Kuwait",
+      "moneda": "Dinar",
+      "valor": 3.2632
+    },
+    {
+      "país": "Malasia",
+      "moneda": "Ringgit",
+      "valor": 0.2317
+    },
+    {
+      "país": "Marruecos",
+      "moneda": "Dirham",
+      "valor": 0.108
+    },
+    {
+      "país": "Nicaragua",
+      "moneda": "Córdoba",
+      "valor": 0.0272
+    },
+    {
+      "país": "Nigeria",
+      "moneda": "Naira",
+      "valor": 0.00062
+    },
+    {
+      "país": "Noruega",
+      "moneda": "Corona",
+      "valor": 0.0964
+    },
+    {
+      "país": "Nueva Zelanda",
+      "moneda": "Dólar",
+      "valor": 0.59345
+    },
+    {
+      "país": "Panamá",
+      "moneda": "Balboa",
+      "valor": 1
+    },
+    {
+      "país": "Paraguay",
+      "moneda": "Guaraní 3/",
+      "valor": 0.1249
+    },
+    {
+      "país": "Perú",
+      "moneda": "Sol",
+      "valor": 0.27182
+    },
+    {
+      "país": "Polonia",
+      "moneda": "Esloti",
+      "valor": 0.2656
+    },
+    {
+      "país": "Puerto Rico",
+      "moneda": "Dólar",
+      "valor": 1
+    },
+    {
+      "país": "Rep. Checa",
+      "moneda": "Corona",
+      "valor": 0.04557
+    },
+    {
+      "país": "Rep. de Sudáfrica",
+      "moneda": "Rand",
+      "valor": 0.05373
+    },
+    {
+      "país": "Rep. Dominicana",
+      "moneda": "Peso",
+      "valor": 0.01703
+    },
+    {
+      "país": "Rumania",
+      "moneda": "Leu",
+      "valor": 0.2282
+    },
+    {
+      "país": "Singapur",
+      "moneda": "Dólar",
+      "valor": 0.7657
+    },
+    {
+      "país": "Suecia",
+      "moneda": "Corona",
+      "valor": 0.10363
+    },
+    {
+      "país": "Suiza",
+      "moneda": "Franco",
+      "valor": 1.2162
+    },
+    {
+      "país": "Tailandia",
+      "moneda": "Baht",
+      "valor": 0.02999
+    },
+    {
+      "país": "Taiwán",
+      "moneda": "Nuevo dólar",
+      "valor": 0.03128
+    },
+    {
+      "país": "Trinidad y Tobago",
+      "moneda": "Dólar",
+      "valor": 0.148
+    },
+    {
+      "país": "Turquía",
+      "moneda": "Lira",
+      "valor": 0.026
+    },
+    {
+      "país": "Ucrania",
+      "moneda": "Hryvnia",
+      "valor": 0.0241
+    },
+    {
+      "país": "Unión Monetaria Europea",
+      "moneda": "Euro 4/",
+      "valor": 1.13625
+    },
+    {
+      "país": "Uruguay",
+      "moneda": "Peso",
+      "valor": 0.0238
+    },
+    {
+      "país": "Venezuela",
+      "moneda": "Bolívar digital 5/",
+      "valor": 0.01153
+    },
+    {
+      "país": "Vietnam",
+      "moneda": "Dong 3/",
+      "valor": 0.03849
+    },
+    {
+      "país": "Derecho Especial de Giro",
+      "moneda": "DEG",
+      "valor": 1.35611
+    }
+  ],
+  "indicadores": [
+    {
+      "titulo": "DOLAR",
+      "descripcion": 19.4912,
+      "fecha_valor": "12/05/25",
+      "fecha_publicacion": "Mon, 12 May 2025 00:00:00 -0600"
+    },
+    {
+      "titulo": "UDIS",
+      "descripcion": 8.459954,
+      "fecha_valor": "12/05/25",
+      "fecha_publicacion": "Fri, 09 May 2025 00:00:00 -0600"
+    },
+    {
+      "titulo": "CCP-DOLARES",
+      "descripcion": 5.64,
+      "fecha_valor": "12/05/25",
+      "fecha_publicacion": "Mon, 12 May 2025 00:00:00 -0600"
+    },
+    {
+      "titulo": "TIIE 28 DIAS",
+      "descripcion": 9.2805,
+      "fecha_valor": "12/05/25",
+      "fecha_publicacion": "Mon, 12 May 2025 00:00:00 -0600"
+    },
+    {
+      "titulo": "TIIE 91 DIAS",
+      "descripcion": 9.3522,
+      "fecha_valor": "12/05/25",
+      "fecha_publicacion": "Mon, 12 May 2025 00:00:00 -0600"
+    },
+    {
+      "titulo": "TIIE 182 DIAS",
+      "descripcion": 9.4572,
+      "fecha_valor": "12/05/25",
+      "fecha_publicacion": "Mon, 12 May 2025 00:00:00 -0600"
+    },
+    {
+      "titulo": "TIIE DE FONDEO",
+      "descripcion": 9.01,
+      "fecha_valor": "12/05/25",
+      "fecha_publicacion": "Mon, 12 May 2025 00:00:00 -0600"
+    }
+  ]
+}
